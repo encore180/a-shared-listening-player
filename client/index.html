@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MUSIC TOGETHER</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="main">
+      <div class="container">
+        <div class="frame">
+          <div class="left__side">
+            <div class="search__wrapper">
+              <input
+                type="text"
+                class="link__input"
+                placeholder="Введите название трека"
+                id="searchInput"
+              />
+              <div class="search__btn" id="searchBtn">
+                <img src="/static/images/search.svg" alt="search" />
+              </div>
+            </div>
+            <div class="tracklist__frame" id="tracks">
+              <!-- Сюда будут вставляться найденные треки -->
+            </div>
+            <p
+              id="loading"
+              style="color: white; margin-top: 10px; display: none"
+            >
+              Загрузка...
+            </p>
+          </div>
+          <div class="right__side">
+            <h1 class="queue__title">Очередь треков:</h1>
+            <div class="queue__frame" id="queueFrame">
+              <!-- треки будут добавляться сюда через JS -->
+            </div>
+            <div class="player__frame">
+              <div class="player__controls">
+                <button id="prevBtn" class="player__btn">
+                  <img src="/static/images/back.svg" alt="Назад" />
+                </button>
+                <button id="playPauseBtn" class="player__btn">
+                  <img
+                    src="/static/images/play.svg"
+                    alt="Воспроизвести"
+                    id="playPauseIcon"
+                  />
+                </button>
+                <button id="nextBtn" class="player__btn">
+                  <img src="/static/images/forward.svg" alt="Вперед" />
+                </button>
+              </div>
+
+              <div class="progress__wrapper" id="progressWrapper">
+                <div class="progress__bar">
+                  <div class="progress__fill" id="progressFill"></div>
+                </div>
+              </div>
+
+              <div class="volume__wrapper">
+                <input
+                  type="range"
+                  id="volumeSlider"
+                  min="0"
+                  max="100"
+                  value="100"
+                />
+              </div>
+
+              <p class="current__track" id="currentTrack">Нет трека</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="static/script.js"></script>
+  </body>
+</html>

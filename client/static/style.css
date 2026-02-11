@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #425681;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.frame {
+    display: flex;
+    gap: 76px;  
+    background-color: #D9D9D9;
+    border-radius: 30px;
+    width: 814px;
+    height: 626px;
+    padding: 74px 70px;
+}
+
+.link__input {
+    font-family: "Montserrat", sans-serif;
+    width: 254px;
+    height: 42px;
+    color: white;
+    font-weight: 500;
+    border: none;
+    background-color: #395184;
+    border-radius: 30px;
+    outline-color: #395184;
+    padding-left: 23px;
+}
+
+.link__input::placeholder {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+}
+
+.search__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.search__btn {
+    width: 42px;
+    height: 42px;
+    background-color: #395184;
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search__btn img {
+    width: 22px;
+    height: 22px;
+}
+
+.tracklist__frame {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    height: 424px;
+    background-color: #395184;
+    border-radius: 30px;
+    margin-top: 12px;
+    padding: 32px 32px;
+    overflow-y: auto; /* добавляем скролл по вертикали */
+}
+
+.track {
+    color: #D9D9D9;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.track:hover {
+  background-color: #6a7aa0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.left__side {
+    display: flex;
+    flex-direction: column;
+}
+
+.right__side {
+    display: flex;
+    flex-direction: column;
+}
+
+.queue__title {
+    color: #395184;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.queue__frame {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  max-height: 200px; /* фиксированная высота */
+  border-radius: 30px;
+  background-color: #395184;
+  padding: 16px;
+  gap: 10px;
+  overflow-y: auto; /* скролл */
+}
+
+.queue__track {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 12px;
+  color: #D9D9D9;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.queue__track:hover {
+  background-color: #6a7aa0;
+}
+
+
+.queue__track .remove__btn {
+  margin-left: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #f55;
+}
+
+.player__frame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    background-color: #395184;
+    border-radius: 30px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.player__controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.player__btn {
+    width: 50px;       /* размер круга */
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.player__btn:hover {
+    background-color: #bdbdbd;
+}
+
+.player__btn img {
+    width: 28px;   /* размер иконки */
+    height: 28px;
+    pointer-events: none; /* чтобы клики шли на кнопку, а не на картинку */
+}
+
+.progress__wrapper {
+    width: 100%;
+    height: 8px;
+    background-color: #567;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 16px 0;
+    position: relative;
+}
+
+.progress__bar {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 4px;
+    position: relative;
+}
+
+.progress__fill {
+    width: 0%;
+    height: 100%;
+    background-color: #3951849f;
+    border-radius: 4px;
+}
+
+.current__track {
+    font-size: 13px;
+    color: #D9D9D9;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+.volume__wrapper {
+    width: 80%;
+    margin: 8px 0;
+}
+
+#volumeSlider {
+    width: 100%;
+    height: 6px;
+    background: #D9D9D9;
+    border-radius: 3px;
+    appearance: none;
+    cursor: pointer;
+}
+
+#volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #395184;
+    cursor: pointer;
+    margin-top: -4px;
+}
+
+#volumeSlider::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #395184;
+    cursor: pointer;
+}
